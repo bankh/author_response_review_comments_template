@@ -1,6 +1,8 @@
 # Author Response Letters
 Latex template to quickly write author response letters to review comments. 
 
+**[Open in Overleaf](https://www.overleaf.com/read/csjrsthfpydt#600dc7)** — read-only template
+
 Based on @mschroen's [review_response_letter](https://github.com/mschroen/review_response_letter). 
 
 ## Example
